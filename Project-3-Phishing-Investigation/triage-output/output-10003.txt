@@ -1,0 +1,33 @@
+=== 1. SENDER CHECK ===
+From: "[ LΕDGΕR ]" <support@rule.se>
+Reply-To: "[ LΕDGΕR ]" <support@rule.se>
+Return-Path: v-6-bounce-10790-1-917253-376905667-93242@rulemailer.se
+Subject: ⚠️ Final Notice: Device Update Needed Immediately
+Date: Tue, 14 Apr 2026 03:15:56 +0200
+Message-ID: <1dd9adfad16f266a82133be5fcc3280e@rule.se>
+X-Sender-IP: 91.240.194.7
+[!] Non-ASCII characters in From (possible homoglyph/lookalike):
+    U+0395 GREEK CAPITAL LETTER EPSILON
+
+=== 2. AUTHENTICATION ===
+Authentication-Results: spf=pass (sender IP is 91.240.194.7) smtp.mailfrom=rulemailer.se; dkim=pass (signature was verified) header.d=rulemailer.se;dkim=pass (signature was verified) header.d=rule.se;dmarc=pass action=none header.from=rule.se;compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of rulemailer.se designates 91.240.194.7 as permitted sender) receiver=protection.outlook.com; client-ip=91.240.194.7; helo=mail7.rulemailer.se; pr=C
+
+=== 3. RECEIVED HOPS (bottom = first hop) ===
+- from mail7.rulemailer.se (91.240.194.7) by SA2PEPF00003F61.mail.protection.outlook.com (10.167.248.36) with Microsoft SMTP Server (version=TLS1_3, cipher=TLS_AE
+- from SA2PEPF00003F61.namprd04.prod.outlook.com (2603:10b6:806:2ce:cafe::ea) by SA1PR04CA0013.outlook.office365.com (2603:10b6:806:2ce::19) with Microsoft SMTP S
+- from SA1PR04CA0013.namprd04.prod.outlook.com (2603:10b6:806:2ce::19) by CH3PR10MB6812.namprd10.prod.outlook.com (2603:10b6:610:14b::6) with Microsoft SMTP Serve
+- from CH3PR10MB6812.namprd10.prod.outlook.com (2603:10b6:610:14b::6) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Tue, 14 Apr 2026 02:03:12 +0000
+
+=== 4. URLs IN BODY (defanged) ===
+hxxp://www[.]rule[.]se
+hxxp://www[.]w3[.]org/1999/xhtml
+hxxps://app[.]rule[.]io/browser/eyJpdiI6IlF4eVBHYmpZSEdFQVBRKzdocEtadFE9PSIsInZhbHVlIjoiTURWQmNhZ29icDA5NUM4MkxsaWpzRmw4cFlXcTRzaGZKWDFWRDRmdE1RVmNtTE5lYjd3dUNo
+hxxps://app[.]rule[.]io/link/eyJpdiI6ImJ4dS9EWWh3Rys2dnM3QUJ5cUdsMkE9PSIsInZhbHVlIjoibEpwS3l1am9DaE8rT2hxenhUN1BJaVRSRmdFTTJrU2ltTzhOT3VPM3RJOXluQkErOXlLekthNVd
+hxxps://app[.]rule[.]io/lookup
+hxxps://app[.]rule[.]io/track/image/eyJpdiI6InVzMDhsQzlONi9qdkM5Y0FOSWlIR2c9PSIsInZhbHVlIjoicDdlWGVCdThRMExHa0JvRGNRNE1OcFE1RE9oSmx6L3VucGNsVSsydnJUN0ducndJM3Nr
+hxxps://app[.]rule[.]io/unsubscribe/eyJpdiI6IlZ5TXVmSEVJci9oOGxqTis3dy93RXc9PSIsInZhbHVlIjoiR3BkZC9qQnJVUVk0NXZIbDhJUithYk5ldFp5SFdyY3VZempseFJrYkdGbzhTRGFLOXAv
+hxxps://img[.]rule[.]io/10790/69dd8b31c43d1
+
+=== 5. ATTACHMENTS ===
+No attachments

@@ -1,0 +1,29 @@
+=== 1. SENDER CHECK ===
+From: Speeder Pro Radar <alert.fujyd@naturespaints.com>
+Reply-To: None
+Return-Path: alert.ktzem@naturespaints.com
+Subject: Erkennt alle Radarbänder X K Ka und KI
+Date: Mon, 13 Apr 2026 15:41:19 +0000
+Message-ID: <f5917747-0b49-4d27-8e7f-b8af582e3223@BL6PEPF0001AB4D.namprd04.prod.outlook.com>
+X-Sender-IP: 52.142.184.119
+
+=== 2. AUTHENTICATION ===
+Authentication-Results: spf=pass (sender IP is 52.142.184.119) smtp.mailfrom=naturespaints.com; dkim=pass (signature was verified) header.d=suntlzynb.aeronovahq.co.uk;dmarc=bestguesspass action=none header.from=naturespaints.com;compauth=pass reason=109
+Received-SPF: Pass (protection.outlook.com: domain of naturespaints.com designates 52.142.184.119 as permitted sender) receiver=protection.outlook.com; client-ip=52.142.184.119; helo=suntlzynb.aeronovahq.co.uk; pr=
+
+=== 3. RECEIVED HOPS (bottom = first hop) ===
+- from suntlzynb.aeronovahq.co.uk (52.142.184.119) by BL6PEPF0001AB4D.mail.protection.outlook.com (10.167.242.71) with Microsoft SMTP Server id 15.20.9769.17 via 
+- from BL6PEPF0001AB4D.namprd04.prod.outlook.com (2603:10b6:208:256:cafe::68) by BL1PR13CA0028.outlook.office365.com (2603:10b6:208:256::33) with Microsoft SMTP S
+- from BL1PR13CA0028.namprd13.prod.outlook.com (2603:10b6:208:256::33) by BN0PR10MB5094.namprd10.prod.outlook.com (2603:10b6:408:129::5) with Microsoft SMTP Serve
+- from BN0PR10MB5094.namprd10.prod.outlook.com (::1) by MW4PR10MB5749.namprd10.prod.outlook.com with HTTPS; Tue, 14 Apr 2026 00:27:32 +0000
+
+=== 4. URLs IN BODY (defanged) ===
+hxxp://172-202-98-170[.]cloud-xip[.]com/4KYYff31882gROX1441lkdgrlvnuv322SXMPWQEPOIHGPDS266231XTQT295237f12
+hxxp://kjujzwne[.]172-202-98-170[.]cloud-xip[.]com/5sGoXw31882Aoyd1441nxnirgywdw322TVDCODJPEGGYLVD266231UXZX295237S12
+hxxp://oppvfoab[.]172-202-98-170[.]cloud-xip[.]com/4JqEAk31882bOpK1441xviwwgfwpc322TDLGUHQLXZAEAWK266231FSIY295237v12
+hxxp://uicavxea[.]172-202-98-170[.]cloud-xip[.]com/track/3Tzonn31882pBRF1441uhctyzainm322BVGOEKFTDLFJIZV266231LBBW295237K12
+hxxps://i[.]imgur[.]com/frZqr94[.]png
+hxxps://i[.]imgur[.]com/k2lEpSB[.]png
+
+=== 5. ATTACHMENTS ===
+No attachments

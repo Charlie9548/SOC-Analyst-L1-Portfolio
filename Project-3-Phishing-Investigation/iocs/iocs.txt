@@ -1,0 +1,58 @@
+# Project 3 IOCs (defanged) - analysis date 2026-11-28
+# Shared-platform indicators (Rule, Microsoft Azure) are context only; do not block alone.
+
+## Sample 10003
+[email]
+support[@]rule[.]se
+v-6-bounce-10790-1-917253-376905667-93242[@]rulemailer[.]se
+message-id: 1dd9adfad16f266a82133be5fcc3280e[@]rule[.]se
+display-name: "[ LΕDGΕR ]" (U+0395 x2)
+
+[ip]
+91[.]240[.]194[.]7
+
+[domain]
+rule[.]se
+rulemailer[.]se
+mail7[.]rulemailer[.]se
+app[.]rule[.]io
+img[.]rule[.]io
+
+[url]
+hxxp://www[.]rule[.]se
+hxxp://www[.]w3[.]org/1999/xhtml
+hxxps://app[.]rule[.]io/browser/eyJpdiI6IlF4eVBHYmpZSEdFQVBRKzdocEtadFE9PSIsInZhbHVlIjoiTURWQmNhZ29icDA5NUM4MkxsaWpzRmw4cFlXcTRzaGZKWDFWRDRmdE1RVmNtTE5lYjd3dUNo
+hxxps://app[.]rule[.]io/link/eyJpdiI6ImJ4dS9EWWh3Rys2dnM3QUJ5cUdsMkE9PSIsInZhbHVlIjoibEpwS3l1am9DaE8rT2hxenhUN1BJaVRSRmdFTTJrU2ltTzhOT3VPM3RJOXluQkErOXlLekthNVd
+hxxps://app[.]rule[.]io/lookup
+hxxps://app[.]rule[.]io/track/image/eyJpdiI6InVzMDhsQzlONi9qdkM5Y0FOSWlIR2c9PSIsInZhbHVlIjoicDdlWGVCdThRMExHa0JvRGNRNE1OcFE1RE9oSmx6L3VucGNsVSsydnJUN0ducndJM3Nr
+hxxps://app[.]rule[.]io/unsubscribe/eyJpdiI6IlZ5TXVmSEVJci9oOGxqTis3dy93RXc9PSIsInZhbHVlIjoiR3BkZC9qQnJVUVk0NXZIbDhJUithYk5ldFp5SFdyY3VZempseFJrYkdGbzhTRGFLOXAv
+hxxps://img[.]rule[.]io/10790/69dd8b31c43d1
+
+## Sample 10005
+[email]
+alert[.]fujyd[@]naturespaints[.]com
+alert[.]ktzem[@]naturespaints[.]com
+
+[ip]
+52[.]142[.]184[.]119
+172[.]202[.]98[.]170
+
+[domain]
+naturespaints[.]com
+aeronovahq[.]co[.]uk
+suntlzynb[.]aeronovahq[.]co[.]uk
+cloud-xip[.]com
+
+[hostname]
+172-202-98-170[.]cloud-xip[.]com
+kjujzwne[.]172-202-98-170[.]cloud-xip[.]com
+oppvfoab[.]172-202-98-170[.]cloud-xip[.]com
+uicavxea[.]172-202-98-170[.]cloud-xip[.]com
+
+[url]
+hxxp://172-202-98-170[.]cloud-xip[.]com/4KYYff31882gROX1441lkdgrlvnuv322SXMPWQEPOIHGPDS266231XTQT295237f12
+hxxp://kjujzwne[.]172-202-98-170[.]cloud-xip[.]com/5sGoXw31882Aoyd1441nxnirgywdw322TVDCODJPEGGYLVD266231UXZX295237S12
+hxxp://oppvfoab[.]172-202-98-170[.]cloud-xip[.]com/4JqEAk31882bOpK1441xviwwgfwpc322TDLGUHQLXZAEAWK266231FSIY295237v12
+hxxp://uicavxea[.]172-202-98-170[.]cloud-xip[.]com/track/3Tzonn31882pBRF1441uhctyzainm322BVGOEKFTDLFJIZV266231LBBW295237K12
+hxxps://i[.]imgur[.]com/frZqr94[.]png
+hxxps://i[.]imgur[.]com/k2lEpSB[.]png
